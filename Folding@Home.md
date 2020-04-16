@@ -1,5 +1,5 @@
-Weew, first wiki post. Here's the foundations so far. 
-**build.sh**
+Weew, first wiki post. Here's the foundations so far.  
+### **build.sh**
 * sets relevant file permissions (chmod +x)
 * create cronjob(s)
     1. 0 */3 * * * running _update_team_stats.py_ (At minute 0 past every 3rd hour.)
