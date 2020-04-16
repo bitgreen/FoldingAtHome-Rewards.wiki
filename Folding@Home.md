@@ -1,4 +1,4 @@
-Weew, first wiki post. Here's the foundations so far.
+Weew, first wiki post. Here's the foundations so far.  
 **build.sh**
 * sets relevant file permissions (chmod +x)
 * create cronjob(s)
