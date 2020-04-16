@@ -1,6 +1,6 @@
 Weew, first wiki post. Here's the foundations so far.  
 ### **build.sh**
-Set .py files in /src with the appropriate permissions 
+Set .py files in _src/_ with the appropriate permissions 
 ```sh
 chmod +x 
 ```
