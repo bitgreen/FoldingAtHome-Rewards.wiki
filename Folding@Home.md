@@ -5,10 +5,14 @@
 Weew, first wiki post. Here's where most info will exist 
 
 ## Reward mechanism
+
+BLOCK REWARD / 3,141,592 * credits 
+BLOCK REWARD / 17.5 * work_units
+
 Example:  
 Processing 2 Work Unit that yielded 128,000 credits since the last snapshot.  
-* 10 / 3,141,592 * 128,000 = 0.407 BITG  
-* 10 / 17.5 * 2 = 1.142 BITG  
+>* 10 / 3,141,592 * 128,000 = 0.407 BITG  
+>* 10 / 17.5 * 2 = 1.142 BITG  
 
 ***
 
