@@ -2,9 +2,13 @@
 
 
 ![alt text](https://i.imgur.com/9LnJBMw.png "Logo Title Text 1")  
-Weew, first wiki post. Here's the foundations so far.  
+Weew, first wiki post. Here's where most info will exist 
 
-
+## Reward mechanism
+Example:  
+  Processing 2 Work Unit that yielded 128,000 credits since the last snapshot.  
+    10 / 3,141,592 * 128,000 = 0.407 BITG  
+    10 / 17.5 * 2 = 1.142 BITG  
 
 ### **build.sh**
 Set _.py_ files in _src/_ with the appropriate permissions 
