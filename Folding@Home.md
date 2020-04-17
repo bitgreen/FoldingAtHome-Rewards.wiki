@@ -10,6 +10,8 @@ Processing 2 Work Unit that yielded 128,000 credits since the last snapshot.
 * 10 / 3,141,592 * 128,000 = 0.407 BITG  
 * 10 / 17.5 * 2 = 1.142 BITG  
 
+***
+
 ### **build.sh**
 Set _.py_ files in _src/_ with the appropriate permissions 
 ```sh
