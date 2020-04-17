@@ -1,4 +1,11 @@
+# Folding@Home - BitGreen Rewards 
+
+
+![alt text](https://i.imgur.com/9LnJBMw.png "Logo Title Text 1")  
 Weew, first wiki post. Here's the foundations so far.  
+
+
+
 ### **build.sh**
 Set _.py_ files in _src/_ with the appropriate permissions 
 ```sh
