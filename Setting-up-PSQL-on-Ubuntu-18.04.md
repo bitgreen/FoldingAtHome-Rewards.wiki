@@ -37,3 +37,10 @@ Allow port 5432 through the firewall before restarting postgresql
 sudo ufw allow 5432/tcp
 sudo systemctl restart postgresql
 ```
+
+
+# running postgre-setup
+```
+sudo apt-get jq cowsay -y
+./postgre-setup.sh
+``` 
