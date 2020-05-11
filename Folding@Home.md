@@ -16,7 +16,7 @@ Folding@home (FAH or F@h) is a distributed computing project for simulating prot
 | 2,275,000 | 0.0078 | 0.00000003125 |
 
 ## Test phase
-Week 1: Run F@H for seven days to monitor the amount of coins transacted in a given week. 
-Week 2: Using the data from Week 1, adjust the pay-out to prevent the wallet from becoming depleted quickly.
-Week 3: Depending on how Week 2 runs, just let it continue.
-Week 4: Review Weeks 1 - 3 to determine the next steps of the project.
+Week 1: Run F@H for seven days to monitor the amount of coins transacted in a given week.  
+Week 2: Using the data from Week 1, adjust the pay-out to prevent the wallet from becoming depleted quickly.  
+Week 3: Depending on how Week 2 runs, just let it continue.  
+Week 4: Review Weeks 1 - 3 to determine the next steps of the project.  
