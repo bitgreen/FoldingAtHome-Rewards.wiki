@@ -1,4 +1,3 @@
-# Setting up PSQL on Ubuntu 18.04
 ```bash
 sudo apt-get update
 sudo apt-get install postgresql postgresql-contrib -y
