@@ -1,31 +1,22 @@
+
 # Folding@Home - BitGreen Rewards 
 
 
 ![alt text](https://i.imgur.com/9LnJBMw.png "Logo Title Text 1")  
-Weew, first wiki post. Here's where most info will exist 
 
-***
+Folding@home (FAH or F@h) is a distributed computing project for simulating protein dynamics, including the process of protein folding and the movements of proteins implicated in a variety of diseases. It brings together citizen scientists who volunteer to run simulations of protein dynamics on their personal computers. Insights from this data are helping scientists to better understand biology, and providing new opportunities for developing therapeutics.
+
 ## Reward mechanism
-**BLOCK REWARD** ÷ _3,141,592_ * **credits**  
-**BLOCK REWARD** ÷ _17.5_ * **work_units**
+| height | wu reward (bitg) | credit reward (bitg) |
+|--|--|--|
+| 175,000 | 0.25 | 0.00000100 |
+| 700,000 | 0.0625 | 0.00000050 |
+| 1,250,000 | 0.0312 | 0.00000025 |
+| 1,750,000 | 0.0156 | 0.0000000625 |
+| 2,275,000 | 0.0078 | 0.00000003125 |
 
-
-##### Example:
-Processing 2 Work Unit that yielded 128,000 credits since the last snapshot.  
-```
-10 ÷ 3141592 * 128,000 = 0.407 BITG  
-10 ÷ 17.5 * 2 = 1.142 BITG  
-``` 
-pay-out: **1.5502 BITG**
-
-
-***
-## File functionality 
-### **build.sh**
-Set _.py_ files in _src/_ with the appropriate permissions 
-```sh
-chmod +x 
-```
->**Create cronjob(s)**
->>0 */3 * * * running **_update_team_stats.py_** (At minute 0 past every 3rd hour.)  
->>1 */3 * * * running **_update_worker_stats.py_** (At minute 1 past every 3rd hour.)
+## Test phase
+Week 1: Run F@H for seven days to monitor the amount of coins transacted in a given week. 
+Week 2: Using the data from Week 1, adjust the pay-out to prevent the wallet from becoming depleted quickly.
+Week 3: Depending on how Week 2 runs, just let it continue.
+Week 4: Review Weeks 1 - 3 to determine the next steps of the project.
