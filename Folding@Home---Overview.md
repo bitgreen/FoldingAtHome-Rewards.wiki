@@ -9,7 +9,7 @@ Folding@home (FAH or F@h) is a distributed computing project for simulating prot
 ## Reward mechanism
 | height | wu reward (bitg) | credit reward (bitg) |
 |--|--|--|
-| < 175,000 | 0.25 | 0.00000100 |
+| < 175,000 | 0.185 | 0.00000100 |
 | >= 175,000 | 0.125 | 0.00000050 |
 | >= 700,000 | 0.0625 | 0.00000025 |
 | >= 1,250,000 | 0.0312 | 0.000000125 |
