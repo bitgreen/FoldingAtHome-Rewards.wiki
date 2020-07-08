@@ -1,6 +1,7 @@
 ## Required Python libraries
 ```bash
 sudo apt-get install python3-psycopg2
+sudo pip3 install xmltodict
 
 git clone https://github.com/jgarzik/python-bitcoinrpc.git
 cd python-bitcoinrpc/
